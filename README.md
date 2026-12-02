@@ -8,7 +8,6 @@ Sistema web para gestionar clientes, negocios, créditos, desembolsos, pagos y c
 - **Frontend:** React y Vite.
 - **Base de datos:** MySQL 8.
 - **Contenedores:** Docker y Docker Compose.
-- **Comunicación y seguridad:** Axios y JWT.
 
 ## Requisitos previos
 
